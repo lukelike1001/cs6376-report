@@ -1,0 +1,12 @@
+# Python 3.10+. Tested with the versions noted.
+numpy            # 1.26
+scipy            # 1.15
+PyYAML           # 6.0
+onnx             # 1.22
+onnxruntime      # 1.23
+textX            # 4.4  (parses the .tree DSL)
+matplotlib       # 3.10
+pytest           # 8
+
+# Only for retraining the networks (train_two_rooms_networks.py):
+# torch

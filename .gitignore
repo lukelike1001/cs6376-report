@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Third-party tools: install them yourself (licences do not allow redistribution)
+/nuXmv_DL
+/cora/
+/CORA/
+
+# Simulink caches and large generated data (rebuild with the scripts in simulink/)
+examples/two_rooms_NAV/simulink/slprj/
+*.slxc
+*.mat
+examples/two_rooms_NAV/simulink/results/perturbed_paths.json
+examples/two_rooms_NAV/simulink/results/*.log
+
+# Scratch output
+out/
