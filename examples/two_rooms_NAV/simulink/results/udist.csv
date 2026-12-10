@@ -1,0 +1,9 @@
+family,value,runs,centre_entered_wall,min_clearance_m,contract_violations,first_contract_violation_tick,contract_violation_kinds,subgoal_order_violations,not_in_goal_at_horizon,first_goal_tick,sim_errors
+udist,0.001,204,0,0.158470459952879,133,168,stay_box:133,0,0,[137 139],0
+udist,0.005,204,0,0.157980954027341,204,157,stay_box:204,0,0,[137 139],0
+udist,0.01,204,0,0.15684785529812,204,50,handoff_box:31 stay_box:173,0,0,[136 139],0
+udist,0.02,204,0,0.154554256316992,204,4,handoff_box:127 stay_box:77,0,0,[136 140],0
+udist,0.05,204,0,0.14762222000707,204,2,handoff_box:105 stay_box:99,0,0,[135 141],0
+udist,0.1,204,0,0.1364290218728,204,1,handoff_box:81 stay_box:123,0,0,[134 143],0
+udist,0.25,204,0,0.0961666163342141,204,1,handoff_box:15 stay_box:189,0,3,[130 151],0
+udist,0.5,204,0,0.00956248282084176,204,1,stay_box:204,0,24,[124 169],0

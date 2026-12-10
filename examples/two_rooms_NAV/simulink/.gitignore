@@ -1,0 +1,6 @@
+# Simulink build caches and generated data (rebuild with build_two_rooms_model.m / export_simulink_data.py)
+slprj/
+*.slxc
+*.mat
+__pycache__/
+results/*.log

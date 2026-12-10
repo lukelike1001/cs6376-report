@@ -1,0 +1,23 @@
+# pipeline_filepaths_config.yaml
+# Configuration for run_compositional_pipeline.py.
+# All paths are relative to two_rooms_NAV/ (the directory containing this file).
+# CLI flags override these values when provided.
+
+paths:
+  nuxmv_bin:     ../../nuXmv_DL/bin/nuXmv
+  nuxmv_cmd:     ../../commands/nuxmv_commands/command_msat_invar_ic3
+  metamodel:     ../../metamodel/behaverify.tx
+  tree:          two_rooms_nav.tree
+  domain_config: two_rooms_domain_config.yaml
+  networks:      networks
+  matlab_bin:    matlab
+  # CORA root added to the MATLAB path; null if CORA is already on it (e.g. via startup.m).
+  cora_dir:      null
+
+# Names in two_rooms_nav.tree that the contracts constrain.
+plant:
+  state_vars:    [robot_x, robot_y, robot_v, robot_theta]
+  position_vars: [robot_x, robot_y]
+  step_var:      step
+  root_node:     Root
+  node_prefix:   follow_     # sub-goal <name> is ticked by node follow_<name>

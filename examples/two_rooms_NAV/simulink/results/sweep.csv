@@ -1,0 +1,24 @@
+family,value,runs,centre_entered_wall,min_clearance_m,contract_violations,first_contract_violation_tick,contract_violation_kinds,subgoal_order_violations,not_in_goal_at_horizon,first_goal_tick,sim_errors
+delay,0.02,204,0,0.156698795610557,5,1,stay_box:5,0,0,[137 140],0
+delay,0.05,204,0,0.154061356461,116,1,handoff_box:4 stay_box:112,0,0,[137 140],0
+delay,0.1,204,0,0.149938051693345,204,1,handoff_box:60 stay_box:144,0,0,[137 140],0
+delay,0.15,204,0,0.146210479231167,204,1,handoff_box:40 stay_box:164,0,0,[138 141],0
+delay,0.19,204,0,0.143523499905816,204,1,handoff_box:65 stay_box:139,0,0,[138 141],0
+jitter,0.05,204,0,0.155253695104506,13,1,stay_box:13,0,0,[137 140],0
+jitter,0.1,204,0,0.152285065546433,132,1,handoff_box:12 stay_box:120,0,0,[137 140],0
+jitter,0.15,204,0,0.149468094405284,204,1,handoff_box:55 stay_box:149,0,0,[137 140],0
+jitter,0.19,204,0,0.147289195268941,204,1,handoff_box:68 stay_box:136,0,0,[137 140],0
+pos_noise,0.01,204,0,0.154881486802677,204,1,handoff_box:17 stay_box:136 tree_runs_corridor:10 tree_runs_doorway:21 tree_runs_room1:1 tree_runs_room2_goal:11 tree_runs_room2_upper:8,0,0,[137 140],0
+pos_noise,0.02,204,0,0.150001190682661,204,1,handoff_box:44 stay_box:121 tree_runs_corridor:16 tree_runs_doorway:10 tree_runs_room1:5 tree_runs_room2_goal:3 tree_runs_room2_upper:5,0,0,[137 140],0
+pos_noise,0.05,204,0,0.138036000365238,204,1,handoff_box:44 stay_box:114 tree_runs_corridor:24 tree_runs_doorway:4 tree_runs_room1:18,12,0,[136 141],0
+pos_noise,0.1,204,0,0.113654492805412,204,1,handoff_box:25 stay_box:162 tree_runs_corridor:15 tree_runs_room1:2,118,0,[137 145],0
+pos_noise,0.2,204,0,0.0688922346646574,204,1,handoff_box:4 stay_box:200,201,0,[143 157],0
+head_noise,0.02,204,0,0.15566382891031,67,1,handoff_box:9 stay_box:58,0,0,[137 139],0
+head_noise,0.05,204,0,0.150777097089168,202,1,handoff_box:64 stay_box:138,0,0,[136 140],0
+head_noise,0.1,204,0,0.142715873173049,204,1,handoff_box:47 stay_box:157,0,0,[136 140],0
+head_noise,0.2,204,0,0.12111976860699,204,1,handoff_box:41 stay_box:163,0,0,[136 142],0
+tau,0.05,204,0,0.154138349237117,106,1,handoff_box:6 stay_box:100,0,0,[137 140],0
+tau,0.1,204,0,0.14990905614465,204,1,handoff_box:55 stay_box:149,0,0,[137 140],0
+tau,0.2,204,0,0.141210080148701,204,1,handoff_box:52 stay_box:152,0,0,[138 141],0
+tau,0.5,204,0,0.104541628979134,204,1,handoff_box:33 stay_box:171,0,0,[143 145],0
+tau,1,204,2,0,204,1,stay_box:204,2,4,[159 180],0

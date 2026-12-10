@@ -1,0 +1,20 @@
+family,value,runs,centre_entered_wall,min_clearance_m,contract_violations,first_contract_violation_tick,contract_violation_kinds,subgoal_order_violations,not_in_goal_at_horizon,first_goal_tick,sim_errors
+udist,0.0005,204,0,0.158516195857647,0,NaN,,0,0,[137 139],0
+udist,0.001,204,0,0.158470459952879,0,NaN,,0,0,[137 139],0
+udist,0.002,204,0,0.158373554587672,0,NaN,,0,0,[137 139],0
+udist,0.005,204,0,0.157980954027341,9,167,stay_box:9,0,0,[137 139],0
+udist,0.01,204,0,0.15684785529812,116,161,stay_box:116,0,0,[136 139],0
+delay,0.002,204,0,0.158334545848174,1,1,stay_box:1,0,0,[137 140],0
+delay,0.005,204,0,0.158060685756055,1,1,stay_box:1,0,0,[137 140],0
+delay,0.01,204,0,0.157609927908021,2,1,stay_box:2,0,0,[137 140],0
+delay,0.02,204,0,0.156698795610557,4,1,stay_box:4,0,0,[137 140],0
+tau,0.002,204,0,0.158334927197076,1,1,stay_box:1,0,0,[137 140],0
+tau,0.005,204,0,0.158062079154575,1,1,stay_box:1,0,0,[137 140],0
+tau,0.01,204,0,0.15761401542713,2,1,stay_box:2,0,0,[137 140],0
+tau,0.02,204,0,0.156714653011143,3,1,stay_box:3,0,0,[137 140],0
+pos_noise,0.0005,204,0,0.158364103828198,2,52,tree_runs_doorway:1 tree_runs_room2_upper:1,0,0,[137 139],0
+pos_noise,0.001,204,0,0.158183586791035,7,50,tree_runs_corridor:1 tree_runs_doorway:3 tree_runs_room2_goal:1 tree_runs_room2_upper:2,0,0,[137 139],0
+pos_noise,0.002,204,0,0.157823109953659,18,25,tree_runs_corridor:5 tree_runs_doorway:7 tree_runs_room1:1 tree_runs_room2_goal:2 tree_runs_room2_upper:3,0,0,[137 139],0
+head_noise,0.001,204,0,0.15841922147232,0,NaN,,0,0,[137 139],0
+head_noise,0.002,204,0,0.158317407462634,0,NaN,,0,0,[137 139],0
+head_noise,0.005,204,0,0.157928129610721,0,NaN,,0,0,[137 139],0

@@ -1,0 +1,138 @@
+[
+  {
+    "family": "udist",
+    "value": 0.001,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.15847045995287859,
+    "contract_violations": 133,
+    "first_contract_violation_tick": 168,
+    "contract_violation_kinds": "stay_box:133",
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      137,
+      139
+    ],
+    "sim_errors": 0
+  },
+  {
+    "family": "udist",
+    "value": 0.005,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.1579809540273415,
+    "contract_violations": 204,
+    "first_contract_violation_tick": 157,
+    "contract_violation_kinds": "stay_box:204",
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      137,
+      139
+    ],
+    "sim_errors": 0
+  },
+  {
+    "family": "udist",
+    "value": 0.01,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.15684785529811959,
+    "contract_violations": 204,
+    "first_contract_violation_tick": 50,
+    "contract_violation_kinds": "handoff_box:31 stay_box:173",
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      136,
+      139
+    ],
+    "sim_errors": 0
+  },
+  {
+    "family": "udist",
+    "value": 0.02,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.15455425631699163,
+    "contract_violations": 204,
+    "first_contract_violation_tick": 4,
+    "contract_violation_kinds": "handoff_box:127 stay_box:77",
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      136,
+      140
+    ],
+    "sim_errors": 0
+  },
+  {
+    "family": "udist",
+    "value": 0.05,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.14762222000706995,
+    "contract_violations": 204,
+    "first_contract_violation_tick": 2,
+    "contract_violation_kinds": "handoff_box:105 stay_box:99",
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      135,
+      141
+    ],
+    "sim_errors": 0
+  },
+  {
+    "family": "udist",
+    "value": 0.1,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.13642902187279959,
+    "contract_violations": 204,
+    "first_contract_violation_tick": 1,
+    "contract_violation_kinds": "handoff_box:81 stay_box:123",
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      134,
+      143
+    ],
+    "sim_errors": 0
+  },
+  {
+    "family": "udist",
+    "value": 0.25,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.096166616334214139,
+    "contract_violations": 204,
+    "first_contract_violation_tick": 1,
+    "contract_violation_kinds": "handoff_box:15 stay_box:189",
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 3,
+    "first_goal_tick": [
+      130,
+      151
+    ],
+    "sim_errors": 0
+  },
+  {
+    "family": "udist",
+    "value": 0.5,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.0095624828208417615,
+    "contract_violations": 204,
+    "first_contract_violation_tick": 1,
+    "contract_violation_kinds": "stay_box:204",
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 24,
+    "first_goal_tick": [
+      124,
+      169
+    ],
+    "sim_errors": 0
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-12-06T22:39:17.273375",
+  "steps": {
+    "contracts": {
+      "wall_sec": 0.0,
+      "skipped": true
+    },
+    "smv_generation": {
+      "wall_sec": 0.383,
+      "smv_bytes": 113345
+    },
+    "nuxmv_verification": {
+      "wall_sec": 231.902,
+      "peak_rss_kb": 82900,
+      "returncode": 0,
+      "invarspec": "true",
+      "ctlspec": null
+    }
+  },
+  "total_wall_sec": 232.298,
+  "verdict": "INVAR=true",
+  "tree_path": "examples/two_rooms_NAV/two_rooms_nav_hysteresis.tree",
+  "contracts_path": "examples/two_rooms_NAV/contracts/cora/two_rooms_dist_0.001.json"
+}

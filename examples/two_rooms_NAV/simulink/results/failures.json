@@ -1,0 +1,309 @@
+{
+  "tau_1_0": {
+    "summary": {
+      "settings": {
+        "delay": 0,
+        "jitter": 0,
+        "max_step": 0.002,
+        "noise": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "runs": 204,
+        "seed": 0,
+        "tau": 1
+      },
+      "runs": 204,
+      "sim_errors": 0,
+      "wall_time_s": 78.158587,
+      "centre_entered_wall": 2,
+      "min_clearance_m": 0,
+      "clearance_resolution_m": 0.000887570792239932,
+      "radius_margin_m": 0,
+      "subgoal_order_violations": 2,
+      "not_in_goal_at_horizon": 4,
+      "first_goal_tick": [
+        159,
+        180
+      ]
+    },
+    "failures": [
+      {
+        "run": 2,
+        "wall": {
+          "time_s": 11.264000000000136,
+          "tick": 56.320000000000675,
+          "x": 7.373788517238081,
+          "y": 7.8001614183206716,
+          "phase": "corridor"
+        },
+        "flips": {
+          "tick": 57,
+          "from": "corridor",
+          "to": "room1",
+          "x": 7.3338127404712319,
+          "y": 7.8101964204414545
+        },
+        "in_goal_at_horizon": false
+      },
+      {
+        "run": 3,
+        "wall": [],
+        "flips": [],
+        "in_goal_at_horizon": false
+      },
+      {
+        "run": 97,
+        "wall": [],
+        "flips": [],
+        "in_goal_at_horizon": false
+      },
+      {
+        "run": 170,
+        "wall": [],
+        "flips": [],
+        "in_goal_at_horizon": false
+      },
+      {
+        "run": 191,
+        "wall": {
+          "time_s": 11.412000000000118,
+          "tick": 57.060000000000585,
+          "x": 7.2862705516079842,
+          "y": 7.8000027475741422,
+          "phase": "corridor"
+        },
+        "flips": {
+          "tick": 58,
+          "from": "corridor",
+          "to": "room1",
+          "x": 7.2372886420099407,
+          "y": 7.8009482734648508
+        },
+        "in_goal_at_horizon": true
+      }
+    ]
+  },
+  "pos_noise_0_04": {
+    "summary": {
+      "settings": {
+        "delay": 0,
+        "jitter": 0,
+        "max_step": 0.002,
+        "noise": [
+          0.04,
+          0.04,
+          0,
+          0
+        ],
+        "runs": 204,
+        "seed": 0,
+        "tau": 0
+      },
+      "runs": 204,
+      "sim_errors": 0,
+      "wall_time_s": 75.318833,
+      "centre_entered_wall": 0,
+      "min_clearance_m": 0.1421993737427128,
+      "clearance_resolution_m": 0.00046253601111989254,
+      "radius_margin_m": 0.1421993737427128,
+      "subgoal_order_violations": 1,
+      "not_in_goal_at_horizon": 0,
+      "first_goal_tick": [
+        136,
+        140
+      ]
+    },
+    "failures": {
+      "run": 98,
+      "wall": [],
+      "flips": {
+        "tick": 89,
+        "from": "room2_upper",
+        "to": "doorway",
+        "x": 6.1281434041567522,
+        "y": 6.46359090972171
+      },
+      "in_goal_at_horizon": true
+    }
+  },
+  "pos_noise_0_05": {
+    "summary": {
+      "settings": {
+        "delay": 0,
+        "jitter": 0,
+        "max_step": 0.002,
+        "noise": [
+          0.05,
+          0.05,
+          0,
+          0
+        ],
+        "runs": 204,
+        "seed": 0,
+        "tau": 0
+      },
+      "runs": 204,
+      "sim_errors": 0,
+      "wall_time_s": 65.76593,
+      "centre_entered_wall": 0,
+      "min_clearance_m": 0.13803600036523792,
+      "clearance_resolution_m": 0.00046189511909827994,
+      "radius_margin_m": 0.13803600036523792,
+      "subgoal_order_violations": 12,
+      "not_in_goal_at_horizon": 0,
+      "first_goal_tick": [
+        136,
+        141
+      ]
+    },
+    "failures": [
+      {
+        "run": 13,
+        "wall": [],
+        "flips": {
+          "tick": 89,
+          "from": "room2_upper",
+          "to": "doorway",
+          "x": 6.1440606636167665,
+          "y": 6.4720580991717407
+        },
+        "in_goal_at_horizon": true
+      },
+      {
+        "run": 15,
+        "wall": [],
+        "flips": {
+          "tick": 88,
+          "from": "room2_upper",
+          "to": "doorway",
+          "x": 6.1358857803735516,
+          "y": 6.4634772257775674
+        },
+        "in_goal_at_horizon": true
+      },
+      {
+        "run": 24,
+        "wall": [],
+        "flips": {
+          "tick": 89,
+          "from": "room2_upper",
+          "to": "doorway",
+          "x": 6.1372050427704687,
+          "y": 6.4753187569422543
+        },
+        "in_goal_at_horizon": true
+      },
+      {
+        "run": 43,
+        "wall": [],
+        "flips": {
+          "tick": 26,
+          "from": "corridor",
+          "to": "room1",
+          "x": 8.6403256952871921,
+          "y": 7.7705673488860221
+        },
+        "in_goal_at_horizon": true
+      },
+      {
+        "run": 46,
+        "wall": [],
+        "flips": {
+          "tick": 88,
+          "from": "room2_upper",
+          "to": "doorway",
+          "x": 6.1387339828299332,
+          "y": 6.4777675942896229
+        },
+        "in_goal_at_horizon": true
+      },
+      {
+        "run": 48,
+        "wall": [],
+        "flips": {
+          "tick": 88,
+          "from": "room2_upper",
+          "to": "doorway",
+          "x": 6.1323568330375373,
+          "y": 6.459812349094368
+        },
+        "in_goal_at_horizon": true
+      },
+      {
+        "run": 75,
+        "wall": [],
+        "flips": {
+          "tick": 52,
+          "from": "doorway",
+          "to": "corridor",
+          "x": 7.1207480597019535,
+          "y": 7.4936017858910358
+        },
+        "in_goal_at_horizon": true
+      },
+      {
+        "run": 79,
+        "wall": [],
+        "flips": {
+          "tick": 89,
+          "from": "room2_upper",
+          "to": "doorway",
+          "x": 6.1337384658613585,
+          "y": 6.477704990580448
+        },
+        "in_goal_at_horizon": true
+      },
+      {
+        "run": 98,
+        "wall": [],
+        "flips": {
+          "tick": 89,
+          "from": "room2_upper",
+          "to": "doorway",
+          "x": 6.1270985255036612,
+          "y": 6.4671837905812461
+        },
+        "in_goal_at_horizon": true
+      },
+      {
+        "run": 99,
+        "wall": [],
+        "flips": {
+          "tick": 88,
+          "from": "room2_upper",
+          "to": "doorway",
+          "x": 6.130941049416899,
+          "y": 6.4631783345827838
+        },
+        "in_goal_at_horizon": true
+      },
+      {
+        "run": 100,
+        "wall": [],
+        "flips": {
+          "tick": 88,
+          "from": "room2_upper",
+          "to": "doorway",
+          "x": 6.1391809569975244,
+          "y": 6.484717102563045
+        },
+        "in_goal_at_horizon": true
+      },
+      {
+        "run": 125,
+        "wall": [],
+        "flips": {
+          "tick": 52,
+          "from": "doorway",
+          "to": "corridor",
+          "x": 7.1094119023664213,
+          "y": 7.49748910934044
+        },
+        "in_goal_at_horizon": true
+      }
+    ]
+  }
+}

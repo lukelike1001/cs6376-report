@@ -1,0 +1,4 @@
+family,value,runs,centre_entered_wall,min_clearance_m,contract_violations,first_contract_violation_tick,contract_violation_kinds,subgoal_order_violations,not_in_goal_at_horizon,first_goal_tick,sim_errors
+delay,0.45,204,0,0.144191508457825,204,1,handoff_box:4 stay_box:200,0,0,[142 147],0
+delay,0.5,204,0,0.110618281176535,204,1,stay_box:204,0,0,[143 154],0
+delay,0.55,204,1,0,204,1,stay_box:204,2,0,[148 173],0

@@ -1,0 +1,110 @@
+# two_rooms_domain_config.yaml
+# Geometry, plant and sub-goals of the two-room NSBT (two_rooms_nav.tree), in metres.
+# The tree states the same sets in its own DSL; tests/two_rooms_NAV checks that they agree.
+#
+# State order follows NAV's dynamics.m: [x, y, v, theta], with
+#   dx = v cos(theta),  dy = v sin(theta),  dv = u1,  dtheta = u2,  u in [-1, 1]^2.
+# The networks take the state in this order and return (u1, u2).
+
+plant:
+  control_period: 0.2     # s; one tick
+  horizon_steps: 180      # 36 s
+  max_speed: 0.45         # m/s; the expert's cruise speed
+
+initial_set:              # 0.2 x 0.2 m in Room 1 (NAV's size), facing south, at rest
+  lower: [9.0, 9.65, 0.0, -1.5707963267948966]
+  upper: [9.2, 9.85, 0.0, -1.5707963267948966]
+
+goal_set:                 # cell (5, 5) of Room 2
+  lower: [3.25, 3.25]
+  upper: [3.9, 3.9]
+
+# The free space: 16 boxes [x_min, x_max, y_min, y_max] covering the lab grid's free cells (0.65 m) of both rooms
+# and the doorway. Everything else is wall.
+free_space:
+  - [2.6, 4.55, 1.3, 5.85]
+  - [1.95, 2.6, 1.95, 5.85]
+  - [4.55, 5.85, 1.95, 5.85]
+  - [5.85, 6.5, 3.25, 3.9]
+  - [1.3, 1.95, 3.9, 5.85]
+  - [3.25, 3.9, 5.85, 6.5]
+  - [5.2, 6.5, 5.85, 6.5]
+  - [5.85, 6.5, 6.5, 7.8]
+  - [5.2, 5.85, 7.15, 11.05]
+  - [6.5, 9.1, 7.15, 7.8]
+  - [2.6, 5.2, 7.8, 11.05]
+  - [7.8, 11.05, 7.8, 9.75]
+  - [1.3, 2.6, 9.1, 11.05]
+  - [5.85, 9.75, 9.75, 11.05]
+  - [3.25, 5.2, 11.05, 11.7]
+  - [7.8, 9.1, 11.05, 11.7]
+
+# The nominal route along the free space's centrelines, from the initial set to the goal set.
+# Its corners are rounded into circular arcs of route_corner_radius, so the expert never turns sharply.
+route_corner_radius: 0.3  # m; about half the corridor's width
+route:
+  - [9.1, 9.75]
+  - [8.6, 7.475]
+  - [6.175, 7.475]
+  - [6.175, 6.175]
+  - [5.525, 6.0]
+  - [3.575, 3.575]
+
+# Where the expert slows down: within inner_radius of the centre its speed is max_speed, rising linearly to the
+# plant's max_speed at outer_radius. Slower turns keep heading uncertainty from spreading into position
+# uncertainty next to the walls, which is what makes the doorway hard to verify.
+slow_zones:
+  - {center: [6.175, 7.475], inner_radius: 0.4, outer_radius: 0.9, max_speed: 0.25}  # the doorway turn
+  - {center: [6.175, 6.175], inner_radius: 0.4, outer_radius: 0.9, max_speed: 0.25}  # Room 2's turn
+
+# Sub-goals, in the order the robot visits them. Each has its own network; the tree's region rule selects it.
+# A region is the set of positions where the rule picks that network: the first matching row wins,
+# with each bound optional (omitted = unbounded). A sub-goal is done when the robot crosses the region bound
+# named by exits_through (to below it), into the next sub-goal's region; the last sub-goal never exits.
+phases:
+  - name: room1
+    region: {y_min: 7.8}
+    exits_through: y_min
+  - name: corridor
+    region: {y_min: 7.15, x_min: 7.15}
+    exits_through: x_min
+  - name: doorway
+    region: {y_min: 6.5}
+    exits_through: y_min
+  - name: room2_upper
+    region: {y_min: 5.2}
+    exits_through: y_min
+  - name: room2_goal
+    region: {}
+
+grid_cell: 0.65           # m; the free-space boxes are unions of these cells
+
+# CORA settings for the sub-goal contracts. alg 'poly' (polynomial zonotopes) keeps the dependence between the
+# state and the network's output through the controller's corrective feedback; with 'lin' (zonotopes, NAV's
+# ARCH-COMP setting), the doorway turn blew up from a +-4 cm start box.
+cora:
+  alg:                poly
+  tensor_order:       3
+  taylor_terms:       4
+  zonotope_order:     100
+  time_step:          0.05
+  poly_method:        regression
+  error_order:        10
+  intermediate_order: 50
+  poly_zono:
+    max_dep_gen_order:      50
+    max_poly_zono_ratio:    0.05
+    restructure_technique:  reducePca
+  max_phase_ticks: 45     # a sub-goal that has not exited after this many ticks fails
+  max_split_depth: 9      # bisections of a sub-goal's start box before giving up (CORA's verify uses 9)
+
+# Chains. The initial set is split into a grid of pieces, and the five contracts are proven from each piece
+# separately (one CORA process per piece, chain_workers at a time). A single chain from the whole initial set
+# loses too much at every hand-off: its hand-off box into room2_goal was 25x wider than the true set, and the
+# last leg could not be verified from it. The contracts nuXmv gets are the hulls of the chains' contracts;
+# every chain checks the goal over the same relative ticks goal_ticks of room2_goal, and the merge checks that
+# the horizon falls in that window for every entry tick the merged contracts allow.
+chains:
+  initial_split: [4, 4]   # pieces along x and y (v and theta are points in the initial set)
+  workers: 4
+  goal_ticks: [40, 80]    # room2_goal: in the goal set at every relative tick in this window

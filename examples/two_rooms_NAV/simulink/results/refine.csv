@@ -1,0 +1,21 @@
+family,value,runs,centre_entered_wall,min_clearance_m,contract_violations,first_contract_violation_tick,contract_violation_kinds,subgoal_order_violations,not_in_goal_at_horizon,first_goal_tick,sim_errors
+delay,0.03,204,0,0.155808094683378,24,1,stay_box:24,0,0,[137 140],0
+delay,0.04,204,0,0.154937764256307,61,1,stay_box:61,0,0,[137 140],0
+delay,0.06,204,0,0.153210982530647,197,1,handoff_box:32 stay_box:165,0,0,[137 140],0
+delay,0.07,204,0,0.152367795727779,204,1,handoff_box:65 stay_box:139,0,0,[137 140],0
+delay,0.08,204,0,0.151553432910645,204,1,handoff_box:92 stay_box:112,0,0,[137 140],0
+jitter,0.02,204,0,0.157358214065315,6,1,stay_box:6,0,0,[137 139],0
+jitter,0.03,204,0,0.156760292713755,7,1,stay_box:7,0,0,[137 139],0
+pos_noise,0.002,204,0,0.157823109953659,184,25,stay_box:166 tree_runs_corridor:5 tree_runs_doorway:7 tree_runs_room1:1 tree_runs_room2_goal:2 tree_runs_room2_upper:3,0,0,[137 139],0
+pos_noise,0.005,204,0,0.156728976611731,203,1,stay_box:175 tree_runs_corridor:6 tree_runs_doorway:8 tree_runs_room1:2 tree_runs_room2_goal:6 tree_runs_room2_upper:6,0,0,[137 139],0
+pos_noise,0.03,204,0,0.146090776745322,204,1,handoff_box:43 stay_box:126 tree_runs_corridor:19 tree_runs_doorway:8 tree_runs_room1:5 tree_runs_room2_goal:1 tree_runs_room2_upper:2,0,0,[136 140],0
+pos_noise,0.04,204,0,0.142199373742713,204,1,handoff_box:36 stay_box:126 tree_runs_corridor:23 tree_runs_doorway:8 tree_runs_room1:11,1,0,[136 140],0
+head_noise,0.005,204,0,0.157928129610721,1,13,stay_box:1,0,0,[137 139],0
+head_noise,0.01,204,0,0.157212102508938,4,12,stay_box:4,0,0,[137 139],0
+tau,0.02,204,0,0.156714653011143,4,1,stay_box:4,0,0,[137 140],0
+tau,0.03,204,0,0.155841639420405,19,1,stay_box:19,0,0,[137 140],0
+tau,0.04,204,0,0.154992181271158,57,1,stay_box:57,0,0,[137 140],0
+tau,0.6,204,0,0.0830622904863413,204,1,handoff_box:19 stay_box:185,0,0,[146 149],0
+tau,0.7,204,0,0.059063769445714,204,1,handoff_box:7 stay_box:197,0,0,[149 155],0
+tau,0.8,204,0,0.0356582169317414,204,1,stay_box:204,0,0,[151 163],0
+tau,0.9,204,0,0.0234999373751068,204,1,stay_box:204,0,0,[154 172],0

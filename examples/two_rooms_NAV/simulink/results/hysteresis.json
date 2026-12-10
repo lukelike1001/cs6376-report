@@ -1,0 +1,212 @@
+[
+  {
+    "pos_noise": 0.05,
+    "hyst": 0,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.13803600036523792,
+    "contract_violations": 204,
+    "subgoal_order_violations": 12,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      136,
+      141
+    ]
+  },
+  {
+    "pos_noise": 0.05,
+    "hyst": 0.05,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.13803600036523792,
+    "contract_violations": 204,
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      136,
+      141
+    ]
+  },
+  {
+    "pos_noise": 0.05,
+    "hyst": 0.1,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.13803600036523792,
+    "contract_violations": 204,
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      136,
+      141
+    ]
+  },
+  {
+    "pos_noise": 0.05,
+    "hyst": 0.2,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.13803600036523792,
+    "contract_violations": 204,
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      136,
+      141
+    ]
+  },
+  {
+    "pos_noise": 0.05,
+    "hyst": 0.4,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.13803600036523792,
+    "contract_violations": 204,
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      136,
+      141
+    ]
+  },
+  {
+    "pos_noise": 0.1,
+    "hyst": 0,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.11365449280541183,
+    "contract_violations": 204,
+    "subgoal_order_violations": 118,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      137,
+      145
+    ]
+  },
+  {
+    "pos_noise": 0.1,
+    "hyst": 0.05,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.11389810055452927,
+    "contract_violations": 204,
+    "subgoal_order_violations": 36,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      137,
+      145
+    ]
+  },
+  {
+    "pos_noise": 0.1,
+    "hyst": 0.1,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.11389810055452927,
+    "contract_violations": 204,
+    "subgoal_order_violations": 1,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      137,
+      145
+    ]
+  },
+  {
+    "pos_noise": 0.1,
+    "hyst": 0.2,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.11389810055452927,
+    "contract_violations": 204,
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      137,
+      145
+    ]
+  },
+  {
+    "pos_noise": 0.1,
+    "hyst": 0.4,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.11389810055452927,
+    "contract_violations": 204,
+    "subgoal_order_violations": 0,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      137,
+      145
+    ]
+  },
+  {
+    "pos_noise": 0.2,
+    "hyst": 0,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.068892234664657437,
+    "contract_violations": 204,
+    "subgoal_order_violations": 201,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      143,
+      157
+    ]
+  },
+  {
+    "pos_noise": 0.2,
+    "hyst": 0.05,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.068892234664657437,
+    "contract_violations": 204,
+    "subgoal_order_violations": 191,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      143,
+      155
+    ]
+  },
+  {
+    "pos_noise": 0.2,
+    "hyst": 0.1,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.063500056917050074,
+    "contract_violations": 204,
+    "subgoal_order_violations": 154,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      143,
+      155
+    ]
+  },
+  {
+    "pos_noise": 0.2,
+    "hyst": 0.2,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.063500056917050074,
+    "contract_violations": 204,
+    "subgoal_order_violations": 56,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      143,
+      155
+    ]
+  },
+  {
+    "pos_noise": 0.2,
+    "hyst": 0.4,
+    "runs": 204,
+    "centre_entered_wall": 0,
+    "min_clearance_m": 0.063500056917050074,
+    "contract_violations": 204,
+    "subgoal_order_violations": 19,
+    "not_in_goal_at_horizon": 0,
+    "first_goal_tick": [
+      143,
+      155
+    ]
+  }
+]
